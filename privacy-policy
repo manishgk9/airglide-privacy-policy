@@ -1,0 +1,31 @@
+Privacy Policy for AirGlide
+
+Effective Date: 2026-06-19
+
+1. Introduction
+Welcome to AirGlide ("we," "our," or "us"). We are committed to protecting your privacy. This Privacy Policy explains how our application, AirGlide, collects, uses, and discloses your information. AirGlide is designed to be a local-first peer-to-peer productivity tool.
+
+2. Data We Collect and How We Use It
+AirGlide relies on local networking and on-device features to function. We do not require you to create an account, and we do not store your personal files on our servers.
+- **Local Network & Wi-Fi**: Used exclusively to discover devices and transfer files securely over your local area network.
+- **Bluetooth & Location**: Used to discover, pair, and connect with your PC or other mobile devices to function as a wireless mouse, keyboard, or gamepad. Location permission is strictly required by the Android operating system to scan for nearby Bluetooth devices. We do not track your physical location.
+- **Storage/Files**: We request access to your files and media solely to allow you to select files for transfer to connected devices, and to save incoming files to your device.
+- **Camera & Microphone**: Used exclusively for the WebCam and Screen Share features. Video and audio streams are transmitted directly to your connected PC via local WebRTC or WebSocket connections. We do not record or store your camera or microphone data.
+
+3. Third-Party Services
+We use Google AdMob to display advertisements within the app. Google AdMob may collect and use device identifiers (such as Android Advertising ID), location data, and other usage data to provide personalized advertising. By using AirGlide, you consent to this data collection by Google in accordance with Google's Privacy Policy (https://policies.google.com/privacy).
+
+4. Data Retention
+Because AirGlide operates primarily via local connections, your files, camera streams, and input strokes (mouse/keyboard) are never stored on our servers. Any settings or preferences are saved locally on your device.
+
+5. Security
+We prioritize the security of your data. All file transfers and streams are conducted directly between your paired devices on your local network. However, please ensure your local Wi-Fi network is secure when using the app.
+
+6. Children's Privacy
+AirGlide is not directed to children under 13, and we do not knowingly collect personal information from children. If we learn we have collected personal information from a child, we will delete it.
+
+7. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy within the app and updating the "Effective Date."
+
+8. Contact Us
+If you have any questions about this Privacy Policy, please contact us at support@airglide.app.
